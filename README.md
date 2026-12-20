@@ -1,6 +1,6 @@
 # Smart Greenhouse (Arduino UNO)
 
-A small automated greenhouse prototype built on an Arduino UNO. It keeps track of temperature, humidity, light, and the current time, and displays everything on a 16x2 LCD. You can leave it running on its own or take over manually with an IR remote.
+A small automated greenhouse prototype built on an Arduino UNO. It keeps track of temperature, humidity, light and the current time, while also displaying everything on a 16x2 LCD. You can leave it running on its own or take over manually with an IR remote.
 
 ## How it works
 
