@@ -49,6 +49,12 @@ For the relay load, `5V` goes to `COM`, and `NO` goes to the LED through the res
 
 *Note: Tinkercad doesn't have the DHT11, DS1302, or 28BYJ-48 stepper, so the diagram uses a TMP36 for temperature, a Micro Servo for the vent, and skips the RTC hardware.*
 
+## Photos
+
+![Hardware Build](docs/build.jpg)
+![IR Remote](docs/remote.jpg)
+
+
 ## IR remote codes
 
 | Button | Hex | Action |
